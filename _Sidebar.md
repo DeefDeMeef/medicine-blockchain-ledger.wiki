@@ -12,7 +12,6 @@
 * [Permissions](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Permissions) 
 * [Models](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Models) 
 * [Manage ID's](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Manage-ID's) 
-* [Blockchain Event](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
-* [Handle Events](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes)
+* [Blockchain Event](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Blockchain-Events) 
 * [Security Layer](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes)
 * [Token Based Auth](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
