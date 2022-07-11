@@ -1,9 +1,9 @@
 # Blockchain Architecture
 ### Timeline
 * [Our Journey](https://github.com/DeefDeMeef/blok-tech/wiki/Git-Strategy) 
-** [Known Bugs](https://github.com/DeefDeMeef/blok-tech/wiki/Code-Editor:-preferences) 
-** [The Future](https://github.com/DeefDeMeef/blok-tech/wiki/Spotify-Api-Research) 
-** [Our Experience](https://github.com/DeefDeMeef/blok-tech/wiki/Spotify-Api-Research) 
+* [Known Bugs](https://github.com/DeefDeMeef/blok-tech/wiki/Code-Editor:-preferences) 
+* [The Future](https://github.com/DeefDeMeef/blok-tech/wiki/Spotify-Api-Research) 
+* [Our Experience](https://github.com/DeefDeMeef/blok-tech/wiki/Spotify-Api-Research) 
 
 ### 🎓 **Learning Progress**
 * [Hyperledger Basic](https://github.com/DeefDeMeef/blok-tech/wiki/Concept---Job-stories---requirement-list---wireframes) 
