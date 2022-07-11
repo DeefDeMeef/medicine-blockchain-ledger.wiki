@@ -37,5 +37,7 @@ So the final product I made is a network where doctors can prescribe medication 
 **Prescription list**
 ![](https://imgur.com/VcG5usl.png)
 
+**Prescription that is picked up and signed by pharmacy**
+![](https://imgur.com/ffsmyu2.png)
 
 
