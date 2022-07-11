@@ -10,7 +10,7 @@
 * [Hyperledger Basics](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Hyperledger-Basics) 
 * [Interact With Contract](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Interact-With-Contract) 
 * [Permissions](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Permissions) 
-* [Models](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
+* [Models](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Models) 
 * [Manage ID's](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
 * [Blockchain Event](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
 * [Handle Events](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes)
