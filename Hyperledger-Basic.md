@@ -1,6 +1,6 @@
 # What is Hyperledger Fabric
 
-Hyperledger Fabric is an open source, permissioned blockchain framework. The game-changer is that this framework is modular and offers unique identity management completely out of the box. 
+Hyperledger Fabric is an open source, permissioned blockchain framework. The game-changer is that this framework is modular and offers unique identity management completely out of the box. It also is the most widely used private blockchain. Used primarily in enterprise settings to make transactions between multiple businesses more seamless and efficient. To accommodate each cases custom needs, Fabric uses their modular design which means that businesses can plug in different functionalities to suit their particular needs.
 
 ### A couple of benefits of HyperLedger Fabric
 1. Open source
