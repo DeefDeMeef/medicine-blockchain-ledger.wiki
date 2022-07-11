@@ -7,7 +7,7 @@
 
 ### 🎓 **Learning Progress**
 * [Hyperledger Basics](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Hyperledger-Basics) 
-* [Interact With Contract](https://github.com/DeefDeMeef/blok-tech/wiki/Job-Stories) 
+* [Interact With Contract](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Interact-With-Contract) 
 * [Permissions](https://github.com/DeefDeMeef/blok-tech/wiki/Requirement-List) 
 * [Models](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
 * [Manage ID's](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
