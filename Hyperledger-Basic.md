@@ -13,4 +13,4 @@ Because of the consensus mechanism Hyperledger Fabric can support quick transact
 ## How does Hyperledger Fabric work?
 A Hyperledger Fabric network is comprised of unique organizations or members that interact with each other on the network. Each organization has a fabric certificate authority and peer nodes. The transaction flow start when a client sends a transaction propasal to other peers. Our client in this project is the backend REST API that can communicate with the smart contract, this contract then sends the information to the network.
 
-![](!https://imgur.com/KlNH98k.png)
+![](https://imgur.com/KlNH98k.png)
