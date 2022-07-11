@@ -1,4 +1,4 @@
-Welcome to the medicine-blockchain-ledger wiki! Here is a short report about the progress during this project.
+Welcome to the medicine-blockchain-ledger wiki! Here is a report about the progress during this project.
 
 # Fast Travel
 ### 🕒 Timeline
