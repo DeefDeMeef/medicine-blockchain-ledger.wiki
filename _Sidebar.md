@@ -6,7 +6,7 @@
 * [Our Experience](https://github.com/DeefDeMeef/blok-tech/wiki/Spotify-Api-Research) 
 
 ### 🎓 **Learning Progress**
-* [Hyperledger Basic](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Hyperledger-Basic) 
+* [Hyperledger Basics](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Hyperledger-Basics) 
 * [Interact With Contract](https://github.com/DeefDeMeef/blok-tech/wiki/Job-Stories) 
 * [Permissions](https://github.com/DeefDeMeef/blok-tech/wiki/Requirement-List) 
 * [Models](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
