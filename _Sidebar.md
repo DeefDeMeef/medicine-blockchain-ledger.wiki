@@ -14,4 +14,4 @@
 * [Manage ID's](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Manage-ID's) 
 * [Blockchain Event](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Blockchain-Events) 
 * [Security Layer](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes)
-* [Token Based Auth](https://github.com/DeefDeMeef/blok-tech/wiki/Wireframes) 
+* [Token Based Auth](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Token-Based-Auth) 
