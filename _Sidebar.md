@@ -1,4 +1,7 @@
 # Blockchain Architecture
+### 🛠 Installation Guide
+* [Guide](https://github.com/DeefDeMeef/medicine-blockchain-ledger#medicine-blockchain-ledger)
+
 ### 🕒 Timeline
 * [Our Journey](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Our-Journey) 
 * [Final Product](https://github.com/DeefDeMeef/medicine-blockchain-ledger/wiki/Our-Journey#final-product)
